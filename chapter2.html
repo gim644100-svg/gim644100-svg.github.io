@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2장 - 미분법</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="site-wrap">
+    <article class="page-card">
+      <div class="meta-nav"><a href="index.html">목차로 돌아가기</a></div>
+      <h1>2장. 미분법</h1>
+      <p>미분은 함수의 순간변화율을 다루며, 그래프의 접선 기울기와 연결됩니다.</p>
+
+      <section class="section">
+        <h2>1. 도함수의 정의</h2>
+        <div class="math-block">\[
+          f'(x)=\lim_{h\to 0}\frac{f(x+h)-f(x)}{h}
+        \]</div>
+        <p>라이프니츠 표기법으로는 \(\frac{dy}{dx}\)를 사용합니다.</p>
+      </section>
+
+      <section class="section">
+        <h2>2. 기본 미분 공식</h2>
+        <div class="math-block">\[
+          \frac{d}{dx}(x^n)=nx^{n-1}, \quad
+          \frac{d}{dx}(\sin x)=\cos x, \quad
+          \frac{d}{dx}(e^x)=e^x
+        \]</div>
+        <div class="math-block">\[
+          (fg)'=f'g+fg', \quad
+          \left(\frac{f}{g}\right)'=\frac{f'g-fg'}{g^2}
+        \]</div>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
